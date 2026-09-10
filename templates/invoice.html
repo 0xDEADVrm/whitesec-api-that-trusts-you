@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoice {{ invoice_id }}</title>
+</head>
+<body>
+
+    <h1>📄 Invoice #{{ invoice_id }}</h1>
+
+    <p>Customer: {{ invoice.customer }}</p>
+
+    <p>Amount: {{ invoice.amount }}</p>
+
+    <p>Description: {{ invoice.description }}</p>
+
+    {% if invoice.flag %}
+        <h2>🚩 Flag</h2>
+        <code>{{ invoice.flag }}</code>
+    {% endif %}
+
+</body>
+</html>
